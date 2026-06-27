@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+
+# Project Results and Temporary Reports
+results/
+results_*/
+hunt.json
+process_lineage.json
+process_lineage.md
+
+# OS files
+.DS_Store
+Thumbs.db
